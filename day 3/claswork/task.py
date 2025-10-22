@@ -1,0 +1,23 @@
+# 1) დაწერეთ კოდი სადაც მომხმარებელს მოთხოვ სახელს, და შემდგომ ის სახელი გამოიტანეთ 
+name=input("Enter your name")
+print(name)
+# 2) დაწერეთ კოდი სადაც მომხმარებელს მოთხოვთ ასაკს, და იგივე ნაირად გამოიტანეთ ის
+age=input("Enter your age")
+print(age)
+#  3) დაწერეთ კოდი სადაც მომხმარებელს მოთხოვ საყვარელ ფერს, რიცხვს, ცხოველს, და შემდეგ გამოიტანეთ (გამოიყენეთ დაახლოებით 3ჯერ ან მეტჯერ)
+color=input("Enter your favourite color")
+number=input("Enter your favourite number")
+animal=input("Enter your favourite animal")
+print(color)
+print(number)
+print(animal)
+#  4) დაწერეთ 4 input() ფუნქცია, სადაც თითოსთვის მომხმარებელი ჩაწერს რაღაც პროდუქტს, შემდეგ გამოიტანეთ ის როგორც სია, მაგალითად:
+product1=input("Enter product")
+product2=input("Enter product")
+product3=input("Enter product")
+product4=input("Enter product")
+print("list:")
+print(product1)
+print(product2)
+print(product3)
+print(product4)
