@@ -1,0 +1,20 @@
+body{
+    background-image: url(./depositphotos_46406669-stock-illustration-delicious-ripe-green-apples-isolated.jpg);
+}
+
+header{
+    text-align: center;
+}
+
+h1 {
+    color: green;
+    text-align: center;
+}
+
+#red {
+    color: red;
+}
+
+#yellow {
+    color: goldenrod;
+}

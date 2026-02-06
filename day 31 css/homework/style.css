@@ -1,0 +1,19 @@
+body{
+    background-color: black;
+}
+
+h1{
+    color: green;
+    border: 5px green solid;
+}
+
+p{
+    color: green;
+    border: 5px green dashed;
+}
+
+button{
+    color: green;
+    background-color: black;
+    border: 5px green dotted;
+}

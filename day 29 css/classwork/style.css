@@ -1,0 +1,25 @@
+.judo{
+    color: aqua;
+}
+
+#jiujitsu{
+    color: cadetblue;
+}
+
+.Basketball{
+    background-color: aqua;
+    color: bisque;
+    text-align: center;
+}
+
+#Rugby{
+    background-color:blue;
+    color: bisque;
+    text-align: right;
+}
+
+.kickboxing{
+    background-color: black ;
+    color: blueviolet;
+    text-align: center;
+}

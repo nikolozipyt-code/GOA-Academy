@@ -1,0 +1,19 @@
+body{
+    background-image: url(./desktop-pc-1920x1080-thumbnail_00197.jpg);
+}
+h1 {
+    color: red;
+    text-align: center;
+}
+
+nav {
+    text-align: center;
+}
+
+.green {
+    color: green;
+}
+
+#yellow {
+    color: goldenrod;
+}
