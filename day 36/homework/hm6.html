@@ -1,0 +1,40 @@
+<!-- 6)div-ში არის მოთავსებული 6 ელემენტი, flex–ის გამოყენებით ისინი ერთ რიგში აღარ ეტევიან. რა უნდა გამოიყენოთ რომ ზოგიერთი ელემენტი ახალ ხაზზე გადაიტანოს, ისე რომ არ იყოს ყველა ერთმანეთთან მიჭუჭყული? კოდიც -->
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    div{
+      display: flex;
+      flex-wrap: wrap;
+      border: 2px solid black;
+      gap: 10px;
+    }
+
+    img{
+      width: 400px;
+      height: 400px;
+      background: steelblue;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+    }
+  </style>
+</head>
+<body>
+
+<div>
+    <img src="download.png" alt=".">
+    <img src="images (1).jpeg" alt=".">
+    <img src="images (2).jpeg" alt=".">
+    <img src="images (3).jpeg" alt=".">
+    <img src="images.jpeg" alt=".">
+    <img src="messi600_1080x1920_eng.webp" alt=".">
+
+</div>
+
+</body>
+</html>

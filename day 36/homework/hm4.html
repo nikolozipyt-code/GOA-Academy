@@ -1,0 +1,33 @@
+<!-- 4)იგივე პირობა, ოღონდ div-ში მყოფ ელემენტებს შორის უნდა იყოს თანაბარი დაშორება -->
+
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <title>.</title>
+  <style>
+    .container {
+      display: flex;
+      justify-content: end;
+      align-items: end;
+      gap: 40px; 
+    }
+
+    .item {
+      padding: 40px;
+      background-color: lightblue;
+      border: 1px solid #333;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>h1</h1>
+    <p>paragraph1</p>
+    <p>paragraph1</p>
+    <button>button</button>
+  </div>
+
+</body>
+</html>
